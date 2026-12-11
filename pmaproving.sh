@@ -20,15 +20,8 @@ MYPASS="secret123" # USER PASSWORD ACCESS DATABASE
 DATABASE="phpmyadmin" # TO CREATE DEFAULT DATABASE
 SOURCE="https://www.phpmyadmin.net/downloads/phpMyAdmin-latest-all-languages.zip"
 ################## END SETTINGS ##################
-#
-## PREPARE REQUIREMENTS
-for pkg in unzip curl; do
-    if ! dpkg -s "$pkg" >/dev/null 2>&1; then
-        apt install -y "$pkg"
-    fi
-done
 
-## DOWNLOAD PACKAGE AND UNPACKING
+## PREPARE REQUIREMENTS
 for pkg in unzip curl; do
     if ! dpkg -s "$pkg" >/dev/null 2>&1; then
         apt install -y "$pkg"
